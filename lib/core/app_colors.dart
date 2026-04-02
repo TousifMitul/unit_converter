@@ -1,8 +1,8 @@
 
-import 'package:flutter/animation.dart';
+import 'package:flutter/material.dart';
 
 class AppColors {
-  static const Color seedColor = Color(0xFF6750A4);
+  static const Color seedColor = Colors.blue;
 
   static const int cardShadowAlpha = 40;
 }
